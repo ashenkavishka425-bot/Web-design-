@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - Pick & Drop</title>
+    <link rel="stylesheet" href="taxi.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        function validateAndConfirm(event) {
+            event.preventDefault(); // Form එක submit වෙලා page එක refresh වෙන එක නවත්තනවා
+            
+            // සරල alert එකක් මගින් ජාවාස්ක්‍රිප්ට් වැඩ කරන බව පෙන්වීම
+            alert("Thank you! Your Pick & Drop ride has been successfully booked. Our driver will contact you shortly.");
+            return true;
+        }
+    </script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="taxi.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="booking.html" class="nav-btn">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <section class="booking-container">
+        <div class="booking-form-box animate-fade">
+            <h2>Book Your <span>Ride Now</span></h2>
+            <p>Fill in the details below and we'll be there in no time!</p>
+
+            <form onsubmit="validateAndConfirm(event)">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Ex: 077 123 4567" required>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>Pickup Location</label>
+                        <input type="text" placeholder="Street, City" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Drop-off Location</label>
+                        <input type="text" placeholder="Street, City" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Time</label>
+                        <input type="time" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Select Vehicle Type</label>
+                    <select required>
+                        <option value="budget">Budget (Small Car)</option>
+                        <option value="city">City (Sedan)</option>
+                        <option value="luxury">Luxury (BMW/Benz)</option>
+                        <option value="van">Van (Full Size)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">CONFIRM BOOKING</button>
+            </form>
+        </div>
+    </section>
+
+   <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Pick & Drop</h3>
+            <p>We are dedicated to providing safe, reliable, and affordable transportation solutions.</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="taxi.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Contact Us</h4>
+            <p>Email: info@pickanddrop.com</p>
+            <p>Phone: +94 112 345 678</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2024 Pick & Drop Taxi Service. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
